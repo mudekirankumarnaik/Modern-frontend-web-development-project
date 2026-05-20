@@ -47,4 +47,5 @@ This project was created as a frontend development practice project to demonstra
 
 Author
 
-Developed by [Your Name]
+Developed by M.Kiran Kumar Naik 
+
